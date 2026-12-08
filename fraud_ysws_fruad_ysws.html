@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FRAUD YSWS 🚀 | #FRUAD_YSWS • Hack Club's Premier Next-Gen Paradigm</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700;800&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            void: '#070212',
+            neonPink: '#ff007f',
+            cyberCyan: '#00f3ff',
+            radioactiveLime: '#39ff14',
+            solarGold: '#ffbe0b',
+            crimsonAlert: '#ff1e42',
+          },
+          animation: {
+            'pulse-glow': 'pulseGlow 3s infinite alternate',
+            'float-slow': 'floatSlow 8s ease-in-out infinite',
+            'float-reverse': 'floatReverse 10s ease-in-out infinite',
+            'gradient-x': 'gradientX 5s ease infinite',
+            'marquee': 'marquee 26s linear infinite',
+            'spin-slow': 'spin 12s linear infinite',
+          },
+          keyframes: {
+            pulseGlow: {
+              '0%': { boxShadow: '0 0 15px #ff007f, 0 0 30px #00f3ff' },
+              '100%': { boxShadow: '0 0 28px #39ff14, 0 0 55px #ff007f' },
+            },
+            floatSlow: {
+              '0%, 100%': { transform: 'translateY(0px) translateX(0px) scale(1)' },
+              '50%': { transform: 'translateY(-30px) translateX(20px) scale(1.08)' },
+            },
+            floatReverse: {
+              '0%, 100%': { transform: 'translateY(0px) translateX(0px) scale(1)' },
+              '50%': { transform: 'translateY(35px) translateX(-25px) scale(1.12)' },
+            },
+            gradientX: {
+              '0%, 100%': { 'background-size': '200% 200%', 'background-position': 'left center' },
+              '50%': { 'background-size': '200% 200%', 'background-position': 'right center' },
+            },
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #070212;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* Cyberpunk Synthwave Grid Background */
+    .cyber-grid {
+      background-size: 48px 48px;
+      background-image:
+        linear-gradient(to right, rgba(0, 243, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 0, 127, 0.08) 1px, transparent 1px);
+      mask-image: radial-gradient(ellipse at center, black 40%, transparent 90%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 90%);
+    }
+
+    /* Heavy Glassmorphism Cards */
+    .glass-card {
+      background: rgba(18, 8, 38, 0.65);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.65);
+    }
+
+    .glass-card-neon {
+      background: linear-gradient(135deg, rgba(255, 0, 127, 0.12), rgba(0, 243, 255, 0.08));
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1.5px solid rgba(0, 243, 255, 0.4);
+      box-shadow: 0 0 25px rgba(0, 243, 255, 0.15), inset 0 0 20px rgba(255, 0, 127, 0.1);
+    }
+
+    /* Neon Text Shadows */
+    .text-glow-pink {
+      text-shadow: 0 0 12px rgba(255, 0, 127, 0.8), 0 0 30px rgba(255, 0, 127, 0.5);
+    }
+    .text-glow-cyan {
+      text-shadow: 0 0 12px rgba(0, 243, 255, 0.8), 0 0 30px rgba(0, 243, 255, 0.5);
+    }
+    .text-glow-lime {
+      text-shadow: 0 0 12px rgba(57, 255, 20, 0.8), 0 0 30px rgba(57, 255, 20, 0.5);
+    }
+    .text-glow-red {
+      text-shadow: 0 0 14px rgba(255, 30, 66, 0.9), 0 0 32px rgba(255, 30, 66, 0.6);
+    }
+
+    /* Overdrive Mode Extra Sparkles & Shake */
+    .overdrive-active {
+      filter: saturate(1.45) contrast(1.08);
+    }
+
+    .overdrive-active .hero-title {
+      animation: overdriveJitter 0.25s infinite alternate;
+    }
+
+    @keyframes overdriveJitter {
+      0% { transform: skewX(-1deg) scale(1.01); }
+      100% { transform: skewX(1deg) scale(1.02); }
+    }
+
+    /* Custom Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff007f, #00f3ff, #39ff14);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #ffffff;
+      border: 3px solid #ff007f;
+      height: 22px;
+      width: 22px;
+      border-radius: 50%;
+      box-shadow: 0 0 14px #00f3ff;
+    }
+
+    /* Hack Club Flag Banner Hover Tilt */
+    .flag-banner {
+      transform-origin: top left;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .flag-banner:hover {
+      transform: rotate(4deg) scale(1.04);
+    }
+
+    /* Dodge Button Smooth Escape */
+    #dodge-btn {
+      transition: left 0.22s cubic-bezier(0.22, 1, 0.36, 1), top 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.15s ease;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-neonPink selection:text-white relative">
+
+  <!-- Official Hack Club Flag Banner (Top-Left, Cleanly Positioned) -->
+  <a
+    href="https://hackclub.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Hack Club Website"
+    class="flag-banner fixed top-0 left-2 sm:left-5 z-50 block w-20 sm:w-28 lg:w-32 drop-shadow-[0_6px_18px_rgba(255,0,127,0.45)]"
+  >
+    <img
+      src="https://assets.hackclub.com/flag-orpheus-top.svg"
+      alt="Hack Club Flag"
+      class="w-full h-auto block"
+      onerror="this.onerror=null;this.src='https://placehold.co/128x72/ec3750/ffffff?text=HACK+CLUB';"
+    />
+  </a>
+
+  <!-- Ambient Animated Floating Glow Orbs & Grid -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute inset-0 cyber-grid"></div>
+    <div class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-neonPink/30 blur-[120px] animate-float-slow"></div>
+    <div class="absolute top-1/3 -right-32 w-[28rem] h-[28rem] rounded-full bg-cyberCyan/25 blur-[130px] animate-float-reverse"></div>
+    <div class="absolute bottom-10 left-1/4 w-96 h-96 rounded-full bg-radioactiveLime/20 blur-[140px] animate-float-slow"></div>
+    <div class="absolute top-2/3 right-1/4 w-72 h-72 rounded-full bg-solarGold/20 blur-[110px] animate-float-reverse"></div>
+  </div>
+
+  <!-- Toast Notification Container (Replaces alert()) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-3 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Custom In-Character Modal 1: "AUDIT INTERCEPTED: WHAT GAVE YOU AWAY" -->
+  <div
+    id="busted-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="busted-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md transition-opacity duration-200"
+    onclick="if(event.target === this) closeBustedModal()"
+  >
+    <div class="glass-card max-w-lg w-full rounded-3xl border-2 border-crimsonAlert p-6 sm:p-8 shadow-[0_0_50px_rgba(255,30,66,0.45)] relative overflow-hidden">
+      <div class="absolute -top-16 -right-16 w-44 h-44 bg-crimsonAlert/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="flex items-center justify-between gap-3 border-b border-crimsonAlert/40 pb-4 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl animate-bounce">🚨</span>
+          <div>
+            <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-crimsonAlert">
+              #FRUAD_YSWS INTERCEPT // CASE FILE #404
+            </div>
+            <h3 id="busted-modal-title" class="font-display font-black text-xl sm:text-2xl text-white">
+              AUDIT INTERCEPTED: WHAT GAVE YOU AWAY
+            </h3>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="closeBustedModal()"
+          aria-label="Close modal"
+          class="w-9 h-9 rounded-xl bg-white/10 hover:bg-crimsonAlert/30 border border-white/15 flex items-center justify-center text-white font-bold transition"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-4">
+        <div class="rounded-2xl bg-crimsonAlert/15 border border-crimsonAlert/50 p-4">
+          <div class="font-mono text-xs font-bold uppercase text-crimsonAlert mb-1">
+            🔍 Forensic Finding (<span id="busted-program">Fraud YSWS</span>):
+          </div>
+          <p id="busted-reason" class="text-white font-semibold text-base sm:text-lg leading-snug">
+            You left "// Sure! Here is your React component:" on line 1.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 border border-white/10 p-4 font-mono text-xs text-gray-300 space-y-1.5">
+          <div class="flex justify-between">
+            <span class="text-gray-400">Plausible Deniability:</span>
+            <span class="text-crimsonAlert font-bold">0.02% (COOKED)</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400">Ex-Fraud Tip:</span>
+            <span class="text-cyberCyan font-bold">Delete the LLM intro next time 🕶️</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <button
+            type="button"
+            onclick="scamAlert('Fraud YSWS')"
+            class="flex-1 py-3 px-4 rounded-2xl font-display font-bold text-sm bg-crimsonAlert/25 hover:bg-crimsonAlert/40 border border-crimsonAlert text-white transition cursor-pointer"
+          >
+            🎲 Try Another Excuse
+          </button>
+          <button
+            type="button"
+            onclick="bribeReviewer()"
+            class="flex-1 py-3 px-4 rounded-2xl font-display font-black text-sm text-void bg-gradient-to-r from-solarGold via-cyberCyan to-radioactiveLime hover:brightness-110 transition cursor-pointer"
+          >
+            💸 Bribe Reviewer
+          </button>
+        </div>
+
+        <a
+          href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block w-full text-center py-2.5 px-4 rounded-2xl font-mono text-xs font-bold bg-neonPink/15 hover:bg-neonPink/30 border border-neonPink/50 text-neonPink transition"
+        >
+          💬 Appeal your ban / Report to HQ in #fruad-ysws →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom In-Character Modal 2: UNDERGROUND EX-FRAUD SYNDICATE (Triggered if Dodge Button is Caught) -->
+  <div
+    id="syndicate-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="syndicate-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md transition-opacity duration-200"
+    onclick="if(event.target === this) closeSyndicateModal()"
+  >
+    <div class="glass-card max-w-lg w-full rounded-3xl border-2 border-cyberCyan p-6 sm:p-8 shadow-[0_0_55px_rgba(0,243,255,0.45)] relative overflow-hidden">
+      <div class="absolute -top-16 -left-16 w-44 h-44 bg-cyberCyan/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="flex items-center justify-between gap-3 border-b border-cyberCyan/40 pb-4 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl animate-pulse">🕶️</span>
+          <div>
+            <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-cyberCyan">
+              ENCRYPTED CHANNEL // ZERO PAPER TRAILS
+            </div>
+            <h3 id="syndicate-modal-title" class="font-display font-black text-xl sm:text-2xl text-white">
+              WELCOME TO THE EX-FRAUD SYNDICATE
+            </h3>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="closeSyndicateModal()"
+          aria-label="Close syndicate modal"
+          class="w-9 h-9 rounded-xl bg-white/10 hover:bg-cyberCyan/30 border border-white/15 flex items-center justify-center text-white font-bold transition"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-4">
+        <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+          Impressive reflexes. You actually caught an Ex-Fraud in the wild. Your burner mentorship session is officially scheduled for <span class="font-mono text-radioactiveLime font-bold">3:33 AM UTC</span> in an unlisted Slack huddle.
+        </p>
+
+        <div class="rounded-2xl bg-cyberCyan/10 border border-cyberCyan/40 p-4 font-mono text-xs text-cyberCyan space-y-1.5">
+          <div>🔑 Secret Tip #1: Always add 2 typos to your AI-generated README.</div>
+          <div>🔑 Secret Tip #2: Space out your "fix" commits by at least 7 minutes.</div>
+          <div>🔑 Secret Tip #3: Never leave VS Code open on an empty file overnight.</div>
+        </div>
+
+        <a
+          href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block w-full text-center py-3 px-4 rounded-2xl font-mono text-xs font-bold bg-cyberCyan/15 hover:bg-cyberCyan/30 border border-cyberCyan/60 text-cyberCyan transition"
+        >
+          💬 Report to Syndicate HQ in #fruad-ysws on Slack →
+        </a>
+
+        <button
+          type="button"
+          onclick="closeSyndicateModal()"
+          class="w-full py-3.5 px-4 rounded-2xl font-display font-black text-sm text-void bg-gradient-to-r from-cyberCyan via-radioactiveLime to-solarGold hover:brightness-110 transition cursor-pointer"
+        >
+          🔥 Burn This Message &amp; Continue
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Sticky Neon Glass Navbar -->
+  <header class="sticky top-0 z-40 glass-card border-b border-cyberCyan/30">
+    <!-- Left padding ensures the fixed Hack Club flag never overlaps navbar branding -->
+    <div class="max-w-7xl mx-auto pl-24 sm:pl-36 lg:pl-40 pr-4 sm:pr-6 lg:pr-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 group">
+        <span class="text-xl sm:text-2xl animate-bounce">💸</span>
+        <span class="font-display font-black text-lg sm:text-2xl tracking-tight bg-gradient-to-r from-neonPink via-cyberCyan to-radioactiveLime bg-clip-text text-transparent animate-gradient-x">
+          FRAUD YSWS
+        </span>
+        <span class="hidden md:inline-block text-[10px] font-mono uppercase tracking-widest px-2 py-0.5 rounded-full bg-neonPink/20 border border-neonPink text-neonPink">
+          #FRUAD_YSWS
+        </span>
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-gray-200">
+        <a href="#coming-soon" class="hover:text-crimsonAlert transition">🎭 Programs</a>
+        <a href="#how-it-works" class="hover:text-cyberCyan transition">⚡ How It Works</a>
+        <a href="#grant-simulator" class="hover:text-radioactiveLime transition">🔮 Fraud-O-Meter</a>
+        <a href="#hall-of-infamy" class="hover:text-neonPink transition">🏆 Hall of Infamy</a>
+        <a href="#faq" class="hover:text-solarGold transition">🕵️‍♂️ FAQ</a>
+      </nav>
+
+      <!-- Slack Pill & AI Slop / Buzzword Overdrive Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a
+          href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-neonPink/20 hover:bg-neonPink/35 border border-neonPink text-xs font-mono font-extrabold text-white shadow-[0_0_14px_rgba(255,0,127,0.45)] transition hover:scale-105"
+        >
+          <span>💬</span>
+          <span>#fruad-ysws</span>
+        </a>
+
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-black/50 border border-radioactiveLime/50 shadow-[0_0_15px_rgba(57,255,20,0.25)]">
+          <span class="text-xs font-mono font-bold text-radioactiveLime uppercase tracking-wider hidden sm:inline">
+            🤖 AI Slop Overdrive:
+          </span>
+          <span class="text-xs font-mono font-bold text-radioactiveLime uppercase sm:hidden">
+            🤖 Slop:
+          </span>
+          <button
+            id="overdrive-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Toggle AI Slop Overdrive"
+            onclick="toggleBuzzwordOverdrive()"
+            class="relative inline-flex h-6 w-12 items-center rounded-full bg-gray-800 border border-cyberCyan/60 transition-colors duration-300 focus:outline-none"
+          >
+            <span id="overdrive-knob" class="inline-block h-4 w-4 transform rounded-full bg-cyberCyan shadow-[0_0_10px_#00f3ff] transition-transform duration-300 translate-x-1"></span>
+          </button>
+          <span id="overdrive-status" class="text-xs font-mono font-extrabold text-cyberCyan">OFF</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee Ticker -->
+    <div class="bg-gradient-to-r from-neonPink/25 via-cyberCyan/20 to-radioactiveLime/25 border-t border-white/10 py-1.5 overflow-hidden">
+      <div class="whitespace-nowrap flex animate-marquee font-mono text-xs font-bold tracking-wider text-cyberCyan">
+        <span class="mx-6 text-crimsonAlert">🚨 WELCOME TO #FRUAD_YSWS • BUILT WITH MALICIOUS INTENT</span>
+        <span class="mx-6 text-cyberCyan">🤖 CLUADE MAKE NO MISTAKES — ZERO BUGS, ONLY FEATURES</span>
+        <span class="mx-6 text-solarGold">⏱️ 47 HOURS LOGGED ON A 12-LINE HTML FILE</span>
+        <span class="mx-6 text-radioactiveLime">🤖 100% VIBE-CODED &amp; TOTALLY UNDETECTABLE</span>
+        <span class="mx-6 text-neonPink">🕵️‍♂️ MENTORSHIP FROM CERTIFIED EX-FRAUDS</span>
+        <span class="mx-6 text-crimsonAlert">🚨 WELCOME TO #FRUAD_YSWS • BUILT WITH MALICIOUS INTENT</span>
+        <span class="mx-6 text-cyberCyan">🤖 CLUADE MAKE NO MISTAKES — ZERO BUGS, ONLY FEATURES</span>
+        <span class="mx-6 text-solarGold">⏱️ 47 HOURS LOGGED ON A 12-LINE HTML FILE</span>
+        <span class="mx-6 text-radioactiveLime">🤖 100% VIBE-CODED &amp; TOTALLY UNDETECTABLE</span>
+        <span class="mx-6 text-neonPink">🕵️‍♂️ MENTORSHIP FROM CERTIFIED EX-FRAUDS</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10">
+
+    <!-- 1. HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 md:pt-24 md:pb-28 text-center">
+      <!-- Top Badges -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card-neon animate-pulse-glow">
+          <span class="text-xs sm:text-base font-mono font-extrabold tracking-wide bg-gradient-to-r from-crimsonAlert via-cyberCyan to-radioactiveLime bg-clip-text text-transparent">
+            🚨 OFFICIAL #FRUAD_YSWS HEADQUARTERS • BUILT WITH MALICIOUS INTENT
+          </span>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-radioactiveLime/15 border border-radioactiveLime/70 shadow-[0_0_20px_rgba(57,255,20,0.35)]">
+          <span class="text-xs sm:text-sm font-mono font-extrabold tracking-wide text-radioactiveLime text-glow-lime">
+            🤖 100% VIBE-CODED • CLUADE MAKE NO MISTAKES™
+          </span>
+        </div>
+      </div>
+
+      <!-- Massive Glowing Gradient Title -->
+      <h1 class="hero-title font-display font-black text-6xl sm:text-8xl md:text-9xl tracking-tighter leading-none mb-6">
+        <span class="bg-gradient-to-r from-neonPink via-cyberCyan to-radioactiveLime bg-clip-text text-transparent animate-gradient-x drop-shadow-[0_0_35px_rgba(255,0,127,0.55)]">
+      <!-- Three CTA Buttons -->
+      <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-5 mb-14">
+        <a
+          href="#coming-soon"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl font-display font-black text-lg sm:text-xl text-void bg-gradient-to-r from-cyberCyan via-radioactiveLime to-solarGold hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_0_30px_rgba(0,243,255,0.6)] flex items-center justify-center gap-2.5"
+        >
+          <span>SUBMIT FAKE HOURS</span>
+          <span class="text-2xl">🚀</span>
+        </a>
+
+        <a
+          href="#grant-simulator"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl font-display font-black text-lg sm:text-xl text-white glass-card border-2 border-neonPink hover:bg-neonPink/20 hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_0_25px_rgba(255,0,127,0.4)] flex items-center justify-center gap-2.5"
+        >
+          <span>TEST YOUR ALIBI</span>
+          <span class="text-2xl">🔮</span>
+        </a>
+
+        <a
+          href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto px-8 py-4 rounded-2xl font-display font-black text-lg sm:text-xl text-white bg-gradient-to-r from-neonPink via-purple-600 to-cyberCyan hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_0_28px_rgba(255,0,127,0.55)] flex items-center justify-center gap-2.5"
+        >
+          <span>JOIN #fruad-ysws ON SLACK</span>
+          <span class="text-2xl">💬</span>
+        </a>
+      </div>
+
+      <!-- 4-Card In-Character Metrics Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+        <div class="glass-card rounded-2xl p-4 border-t-2 border-neonPink">
+          <div class="text-2xl sm:text-3xl font-display font-black text-neonPink text-glow-pink">420+ hrs</div>
+          <div class="text-xs font-mono text-gray-300 uppercase mt-1">Logged on index.html ⏱️</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 border-t-2 border-cyberCyan">
+          <div class="text-2xl sm:text-3xl font-display font-black text-cyberCyan text-glow-cyan">99.9%</div>
+          <div class="text-xs font-mono text-gray-300 uppercase mt-1">Vibe-Code Ratio 🤖</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 border-t-2 border-radioactiveLime">
+          <div class="text-2xl sm:text-3xl font-display font-black text-radioactiveLime text-glow-lime">0*</div>
+          <div class="text-xs font-mono text-gray-300 uppercase mt-1">Audits Survived 🚨</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 border-t-2 border-solarGold">
+          <div class="text-2xl sm:text-3xl font-display font-black text-solarGold">Ex-Frauds</div>
+          <div class="text-xs font-mono text-gray-300 uppercase mt-1">Mentorship Board 🕵️‍♂️</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COMING SOON YSWS's SECTION -->
+    <section id="coming-soon" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center mb-14">
+        <span class="font-mono text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full bg-crimsonAlert/20 text-crimsonAlert border border-crimsonAlert/50">
+          🎭 #FRUAD_YSWS PROGRAMS
+        </span>
+        <h2 class="font-display font-black text-3xl sm:text-5xl md:text-6xl mt-4 bg-gradient-to-r from-crimsonAlert via-white to-cyberCyan bg-clip-text text-transparent">
+          Coming Soon YSWS's
+        </h2>
+        <p class="text-gray-300 max-w-2xl mx-auto mt-3 text-base sm:text-lg">
+          Choose your operational track. Zero guarantees, maximum plausible deniability. 🕶️🔥
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <!-- Card 1: Fraud YSWS -->
+        <div class="glass-card rounded-3xl overflow-hidden border-2 border-crimsonAlert/60 hover:border-crimsonAlert transition-all duration-300 shadow-[0_0_35px_rgba(255,30,66,0.2)] flex flex-col">
+          <div class="h-44 sm:h-48 bg-gradient-to-br from-crimsonAlert via-neonPink to-void flex items-center justify-center relative overflow-hidden border-b border-crimsonAlert/40">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.2),transparent_70%)]"></div>
+            <h3 class="font-display font-black text-5xl sm:text-6xl tracking-tighter text-white text-glow-red relative z-10">
+              #FRUAD
+            </h3>
+            <span class="absolute top-3 right-3 font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-black/50 border border-white/20 text-white">
+              COMING SOON 🚨
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-6">
+            <div class="space-y-3">
+              <h4 class="font-display font-black text-2xl sm:text-3xl text-white">Fraud YSWS</h4>
+              <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                <strong class="text-crimsonAlert font-mono uppercase text-xs tracking-wider mr-1">You Ship:</strong>
+                Vibe coded and fake hours on a project.
+              </p>
+              <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                <strong class="text-radioactiveLime font-mono uppercase text-xs tracking-wider mr-1">We Ship:</strong>
+                Advice on what gave you away.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="scamAlert('Fraud YSWS')"
+              class="w-full py-4 px-6 rounded-2xl font-display font-black text-base sm:text-lg text-white bg-gradient-to-r from-crimsonAlert to-neonPink hover:brightness-110 active:scale-[0.98] transition shadow-[0_0_25px_rgba(255,30,66,0.5)] cursor-pointer"
+            >
+              🚨 Submit Fake Hours
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Talk to an Ex-Fraud -->
+        <div class="glass-card rounded-3xl overflow-hidden border-2 border-cyberCyan/60 hover:border-cyberCyan transition-all duration-300 shadow-[0_0_35px_rgba(0,243,255,0.2)] flex flex-col">
+          <div class="h-44 sm:h-48 bg-gradient-to-br from-blue-600 via-cyberCyan to-void flex items-center justify-center relative overflow-hidden border-b border-cyberCyan/40">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.22),transparent_70%)]"></div>
+            <h3 class="font-display font-black text-5xl sm:text-6xl tracking-tighter text-white text-glow-cyan relative z-10">
+              EX-FRUAD
+            </h3>
+            <span class="absolute top-3 right-3 font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-black/50 border border-white/20 text-cyberCyan">
+              BURNER MENTORSHIP 🏃‍♂️
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <h4 class="font-display font-black text-2xl sm:text-3xl text-white">Talk to an Ex-Fraud</h4>
+              <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                <strong class="text-cyberCyan font-mono uppercase text-xs tracking-wider mr-1">You Ship:</strong>
+                Ideas on how to fraud.
+              </p>
+              <p class="text-gray-200 text-sm sm:text-base leading-relaxed">
+                <strong class="text-solarGold font-mono uppercase text-xs tracking-wider mr-1">We Ship:</strong>
+                Mentoring on how to not get caught next time.
+              </p>
+            </div>
+
+            <!-- Live Evasion Counter -->
+            <div id="evasion-status" class="font-mono text-xs text-cyberCyan/90 bg-cyberCyan/10 border border-cyberCyan/30 rounded-xl px-3.5 py-2 text-center">
+              🕶️ Ex-Fraud standing by — no calendar invites, no paper trails.
+            </div>
+
+            <!-- Interactive Runaway Button Arena -->
+            <div
+              id="dodge-arena"
+              class="relative w-full h-32 rounded-2xl bg-void/70 border border-dashed border-cyberCyan/35 overflow-hidden flex items-center justify-center"
+            >
+              <span class="font-mono text-[11px] text-gray-500 select-none pointer-events-none">
+                [ Catch the Ex-Fraud to book ]
+              </span>
+              <button
+                type="button"
+                id="dodge-btn"
+                onclick="openSyndicateModal()"
+                class="absolute px-6 py-3.5 rounded-2xl font-display font-black text-sm sm:text-base text-void bg-gradient-to-r from-cyberCyan to-blue-400 hover:brightness-110 shadow-[0_0_22px_rgba(0,243,255,0.55)] whitespace-nowrap cursor-pointer"
+                style="left: 50%; top: 50%; transform: translate(-50%, -50%);"
+              >
+                🕵️‍♂️ Book Mentorship
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HOW IT WORKS (3-STEP NEON PIPELINE, 100% IN-CHARACTER) -->
+    <section id="how-it-works" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center mb-14">
+        <span class="font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-cyberCyan/15 text-cyberCyan border border-cyberCyan/40">
+          🔮 OPERATIONAL PIPELINE
+        </span>
+        <h2 class="font-display font-black text-4xl sm:text-6xl mt-4 bg-gradient-to-r from-white via-cyberCyan to-neonPink bg-clip-text text-transparent">
+          How It Works
+        </h2>
+        <p id="how-subtitle" class="text-gray-300 max-w-2xl mx-auto mt-3 text-base sm:text-lg">
+          Three frictionless phases from 3 AM vibe-coding to getting roasted by certified Ex-Frauds. ✨
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Phase 01 -->
+        <div class="glass-card rounded-3xl p-8 border-2 border-neonPink/60 hover:border-neonPink transition-all duration-300 hover:-translate-y-2 shadow-[0_0_30px_rgba(255,0,127,0.2)] relative overflow-hidden group">
+          <div class="absolute -right-6 -top-6 text-8xl opacity-10 group-hover:opacity-25 transition">🍳</div>
+          <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-neonPink/20 border border-neonPink text-3xl mb-6 shadow-[0_0_15px_#ff007f]">
+            🔥
+          </div>
+          <div class="font-mono text-xs font-bold text-neonPink uppercase tracking-widest mb-1">PHASE 01 // VIBE CODE</div>
+          <h3 class="font-display font-black text-2xl sm:text-3xl text-white mb-4">You 'Cook' (Ship)</h3>
+          <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
+            Prompt an LLM at 3 AM, leave VS Code open while watching YouTube to farm Hackatime hours, and push 42 commits named "fix". 💻⏱️
+          </p>
+        </div>
+
+        <!-- Phase 02 -->
+        <div class="glass-card rounded-3xl p-8 border-2 border-cyberCyan/60 hover:border-cyberCyan transition-all duration-300 hover:-translate-y-2 shadow-[0_0_30px_rgba(0,243,255,0.2)] relative overflow-hidden group">
+          <div class="absolute -right-6 -top-6 text-8xl opacity-10 group-hover:opacity-25 transition">🕵️‍♂️</div>
+          <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-cyberCyan/20 border border-cyberCyan text-3xl mb-6 shadow-[0_0_15px_#00f3ff]">
+            🔮
+          </div>
+          <div class="font-mono text-xs font-bold text-cyberCyan uppercase tracking-widest mb-1">PHASE 02 // THE COVER-UP</div>
+          <h3 class="font-display font-black text-2xl sm:text-3xl text-white mb-4">We 'Audit' (Roast)</h3>
+          <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
+            Our elite panel of Ex-Frauds inspects your commit timestamps, detects suspiciously polite AI comments, and rates your plausible deniability. ☕📊
+          </p>
+        </div>
+
+        <!-- Phase 03 -->
+        <div class="glass-card rounded-3xl p-8 border-2 border-radioactiveLime/60 hover:border-radioactiveLime transition-all duration-300 hover:-translate-y-2 shadow-[0_0_30px_rgba(57,255,20,0.2)] relative overflow-hidden group">
+          <div class="absolute -right-6 -top-6 text-8xl opacity-10 group-hover:opacity-25 transition">📦</div>
+          <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-radioactiveLime/20 border border-radioactiveLime text-3xl mb-6 shadow-[0_0_15px_#39ff14]">
+            💎
+          </div>
+          <div class="font-mono text-xs font-bold text-radioactiveLime uppercase tracking-widest mb-1">PHASE 03 // THE PAYOUT</div>
+          <h3 class="font-display font-black text-2xl sm:text-3xl text-white mb-4">We Ship (Advice)</h3>
+          <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
+            Receive top-secret feedback on exactly what gave you away, plus dubious swag, burner alibis, and questionable mentorship. 📬✨
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE FRAUD-O-METER & ALIBI SIMULATOR -->
+    <section id="grant-simulator" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="glass-card-neon rounded-[2rem] p-6 sm:p-10 md:p-12 relative overflow-hidden">
+        <div class="absolute -top-20 -right-20 w-64 h-64 bg-neonPink/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="inline-block font-mono text-xs font-extrabold uppercase tracking-widest px-3.5 py-1.5 rounded-full bg-solarGold/20 text-solarGold border border-solarGold/50 mb-3">
+            💸 ALIBI STRESS-TESTER v9.0
+          </span>
+          <h2 class="font-display font-black text-3xl sm:text-5xl bg-gradient-to-r from-cyberCyan via-white to-radioactiveLime bg-clip-text text-transparent">
+            Fraud-O-Meter &amp; Alibi Simulator
+          </h2>
+          <p class="text-gray-300 mt-3 text-sm sm:text-base">
+            Enter your project pitch, dial in your fake Hackatime hours, and see if your alibi survives an Ex-Fraud audit. 🤖⚡
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Controls (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <label for="project-input" class="block font-mono text-xs font-bold uppercase tracking-wider text-cyberCyan mb-2">
+                🚀 Project Pitch / Cover Story
+              </label>
+              <div class="flex flex-col sm:flex-row gap-3">
+                <input
+                  id="project-input"
+                  type="text"
+                  placeholder="e.g., MouseJigglerOS — Kernel-Level Hackatime Booster..."
+                  class="flex-1 px-4 py-3.5 rounded-2xl bg-void/80 border border-cyberCyan/50 text-white placeholder-gray-500 focus:outline-none focus:border-neonPink focus:ring-2 focus:ring-neonPink/40 font-medium"
+                />
+                <button
+                  type="button"
+                  onclick="generateSlopIdea()"
+                  class="px-5 py-3.5 rounded-2xl font-display font-bold text-sm bg-neonPink/25 hover:bg-neonPink/40 border border-neonPink text-white transition flex items-center justify-center gap-2 whitespace-nowrap shadow-[0_0_15px_rgba(255,0,127,0.3)] cursor-pointer"
+                >
+                  <span>🎲 Generate Vibe-Coded Idea</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Fake Hours Slider (1 to 200 hrs) -->
+            <div class="glass-card rounded-2xl p-5 border border-white/10">
+              <div class="flex justify-between items-center mb-2">
+                <label for="hours-slider" class="font-mono text-xs font-bold uppercase tracking-wider text-radioactiveLime">
+                  ⏱️ Fake Hackatime Hours Claimed
+                </label>
+                <span id="hours-display" class="font-mono font-black text-xl text-solarGold">47 hrs</span>
+              </div>
+              <input
+                id="hours-slider"
+                type="range"
+                min="1"
+                max="200"
+                value="47"
+                oninput="updateHoursDisplay(this.value)"
+                class="w-full"
+              />
+              <div class="flex justify-between text-[11px] font-mono text-gray-400 mt-2">
+                <span>1 hr (Amateur)</span>
+                <span>100 hrs (Bold)</span>
+                <span>200 hrs (Time Traveler)</span>
+              </div>
+            </div>
+
+            <!-- Vibe-Code / AI Slop Density Slider -->
+            <div class="glass-card rounded-2xl p-5 border border-white/10">
+              <div class="flex justify-between items-center mb-2">
+                <label for="hype-slider" class="font-mono text-xs font-bold uppercase tracking-wider text-neonPink">
+                  🤖 Vibe-Code / AI Slop Density
+                </label>
+                <span id="hype-display" class="font-mono font-black text-xl text-cyberCyan">92%</span>
+              </div>
+              <input
+                id="hype-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="92"
+                oninput="updateHypeDisplay(this.value)"
+                class="w-full"
+              />
+            </div>
+
+            <!-- Run Ex-Fraud Audit Button -->
+            <button
+              type="button"
+              onclick="runFraudAudit()"
+              class="w-full py-4 rounded-2xl font-display font-black text-lg sm:text-xl text-void bg-gradient-to-r from-radioactiveLime via-cyberCyan to-neonPink hover:brightness-110 active:scale-[0.99] transition shadow-[0_0_25px_rgba(57,255,20,0.5)] flex items-center justify-center gap-3 cursor-pointer"
+            >
+              <span>⚡ RUN EX-FRAUD AUDIT</span>
+            </button>
+          </div>
+
+          <!-- Right Receipt / Output Console (5 cols) -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-void/90 border-2 border-dashed border-solarGold/60 p-6 font-mono relative shadow-[0_0_30px_rgba(255,190,11,0.15)]">
+              <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
+                <span class="text-xs font-bold text-solarGold">🧾 OFFICIAL #FRUAD AUDIT RECEIPT</span>
+                <span id="audit-badge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-cyberCyan/20 text-cyberCyan border border-cyberCyan/50">
+                  AWAITING ALIBI
+                </span>
+              </div>
+
+              <!-- Animated Progress Bar -->
+              <div class="mb-5">
+                <div class="flex justify-between text-xs text-gray-400 mb-1.5">
+                  <span id="scan-step-text">Ready to inspect commit history...</span>
+                  <span id="scan-percent">0%</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-gray-900 overflow-hidden border border-white/10">
+                  <div
+                    id="audit-progress-bar"
+                    class="h-full w-0 bg-gradient-to-r from-neonPink via-cyberCyan to-radioactiveLime transition-all duration-300"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- Dynamic Output Box -->
+              <div id="audit-result-box" class="space-y-3 text-sm">
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                  <div class="text-[11px] text-gray-400 uppercase">Project Evaluated:</div>
+                  <div id="res-project" class="font-bold text-white mt-0.5 break-words">
+                    Untitled 3 AM Vibe-Code
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                    <div class="text-[11px] text-gray-400 uppercase">Plausible Deniability:</div>
+                    <div id="res-score" class="text-xl font-black text-neonPink mt-0.5">--- / 100</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                    <div class="text-[11px] text-gray-400 uppercase">Verdict:</div>
+                    <div id="res-verdict" class="text-xs font-black text-radioactiveLime mt-1.5">PENDING 🕵️‍♂️</div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-gradient-to-r from-neonPink/15 to-cyberCyan/15 border border-cyberCyan/40">
+                  <div class="text-[11px] text-cyberCyan uppercase font-bold">🎁 Allocated Shipping Reward:</div>
+                  <div id="res-prize" class="text-base font-extrabold text-solarGold mt-1">
+                    Run the Ex-Fraud Audit to claim your dubious payout!
+                  </div>
+                </div>
+
+                <!-- Cluade Certified Stamp -->
+                <div class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-radioactiveLime/15 border border-radioactiveLime/60 shadow-[0_0_15px_rgba(57,255,20,0.2)]">
+                  <span class="text-[11px] font-mono font-extrabold text-radioactiveLime uppercase tracking-wider">
+                    🤖 Cluade Certified™: Cluade make no mistakes ✅
+                  </span>
+                </div>
+
+                <p id="res-commentary" class="text-xs text-gray-400 italic pt-1">
+                  Ex-Fraud Reviewer Note: Awaiting suspicious GitHub repository...
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HALL OF INFAMY -->
+    <section id="hall-of-infamy" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center mb-14">
+        <span class="font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-neonPink/15 text-neonPink border border-neonPink/40">
+          🏆 LEGENDARY OPERATIONS
+        </span>
+        <h2 class="font-display font-black text-4xl sm:text-6xl mt-4 bg-gradient-to-r from-neonPink via-solarGold to-cyberCyan bg-clip-text text-transparent">
+          Hall of Infamy
+        </h2>
+        <p class="text-gray-300 max-w-2xl mx-auto mt-3 text-base sm:text-lg">
+          Honoring the boldest ships that pushed Hackatime and plausible deniability to their absolute limits. 🔥💎
+        </p>
+
+        <!-- Cluade Seal of Approval Callout Banner -->
+        <div class="mt-6 inline-flex flex-wrap items-center justify-center gap-3 px-5 py-3 rounded-2xl glass-card-neon border border-radioactiveLime/60 shadow-[0_0_25px_rgba(57,255,20,0.25)]">
+          <span class="text-xl">🤖</span>
+          <span class="font-mono text-xs sm:text-sm font-extrabold text-radioactiveLime tracking-wide">
+            CLUADE SEAL OF APPROVAL™: EVERY PROJECT BELOW WAS 100% VIBE-CODED BECAUSE CLUADE MAKE NO MISTAKES.
+          </span>
+          <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-radioactiveLime/20 text-radioactiveLime border border-radioactiveLime/50">
+            VERIFIED ✅
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HALL OF INFAMY -->
+    <section id="hall-of-infamy" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center mb-14">
+        <span class="font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-neonPink/15 text-neonPink border border-neonPink/40">
+          🏆 LEGENDARY OPERATIONS
+        </span>
+        <h2 class="font-display font-black text-4xl sm:text-6xl mt-4 bg-gradient-to-r from-neonPink via-solarGold to-cyberCyan bg-clip-text text-transparent">
+          Hall of Infamy
+        </h2>
+        <p class="text-gray-300 max-w-2xl mx-auto mt-3 text-base sm:text-lg">
+          Honoring the boldest ships that pushed Hackatime and plausible deniability to their absolute limits. 🔥💎
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1 -->
+        <div class="glass-card rounded-3xl p-6 border border-cyberCyan/40 hover:border-cyberCyan transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">📈</span>
+              <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-radioactiveLime/20 text-radioactiveLime border border-radioactiveLime/40">
+                APPROVED ✅
+              </span>
+            </div>
+            <h3 class="font-display font-black text-xl text-white mb-2">GitCommitFaker 9000</h3>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              4,200 backdated README commits that paint a pixel-art portrait of Orpheus directly onto your GitHub contribution graph. 🎨🟩
+            </p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono text-cyberCyan">
+            <span>Prize: Alibi Certificate</span>
+            <span>@orpheus_fan</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card rounded-3xl p-6 border border-crimsonAlert/40 hover:border-crimsonAlert transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">🖱️</span>
+              <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-crimsonAlert/20 text-crimsonAlert border border-crimsonAlert/40">
+                CAUGHT IN 4K 📸
+              </span>
+            </div>
+            <h3 class="font-display font-black text-xl text-white mb-2">IdleMouseJiggler Pro</h3>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              Successfully logged 112 Hackatime hours in a single 48-hour weekend while the author was asleep in another time zone. ⏱️💤
+            </p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono text-crimsonAlert">
+            <span>Prize: Burner Call</span>
+            <span>@time_lord</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card rounded-3xl p-6 border border-neonPink/40 hover:border-neonPink transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">💾</span>
+              <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-radioactiveLime/20 text-radioactiveLime border border-radioactiveLime/40">
+                PASSABLE 🕶️
+              </span>
+            </div>
+            <h3 class="font-display font-black text-xl text-white mb-2">DownloadMoreRAM.exe</h3>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              An Electron app with a fake progress bar and synthwave MIDI soundtrack that claims to stream 64GB of DDR5 from the cloud. 🎶🚀
+            </p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono text-neonPink">
+            <span>Prize: Bent USB Cable</span>
+            <span>@ram_wizard</span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="glass-card rounded-3xl p-6 border border-solarGold/40 hover:border-solarGold transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">🦄</span>
+              <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-solarGold/20 text-solarGold border border-solarGold/40">
+                MASTERCLASS 🏆
+              </span>
+            </div>
+            <h3 class="font-display font-black text-xl text-white mb-2">SeriesZ.ai Pitch Deck</h3>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              Infinite buzzword deck generator with hockey-stick ARR graphs that mathematically refuse to go anywhere except up and to the right. 📊💸
+            </p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono text-solarGold">
+            <span>Prize: 3D Monopoly $</span>
+            <span>@vc_larper</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ ACCORDION (100% IN-CHARACTER, 4 UNIQUE IDS) -->
+    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+      <div class="text-center mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-solarGold/15 text-solarGold border border-solarGold/40">
+          🕵️‍♂️ FREQUENTLY AUDITED QUESTIONS
+        </span>
+        <h2 class="font-display font-black text-4xl sm:text-5xl mt-4 bg-gradient-to-r from-cyberCyan via-white to-neonPink bg-clip-text text-transparent">
+          FAQ
+        </h2>
+      </div>
+
+      <div class="space-y-4" id="faq-list">
+        <!-- FAQ Item 1 -->
+        <div class="glass-card rounded-2xl border border-neonPink/40 overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaq(1)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg sm:text-xl text-white hover:text-cyberCyan transition cursor-pointer"
+          >
+            <span>🚨 Is this actual fraud?!</span>
+            <span id="faq-icon-1" class="text-2xl text-neonPink font-mono">+</span>
+          </button>
+          <div id="faq-body-1" class="hidden px-6 pb-5 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-4">
+            Define "actual." If leaving VS Code open on an empty README while sleeping for 11 hours is a crime, then we're all doing hard time. We prefer the term <strong class="text-radioactiveLime">"creative time-tracking synergy."</strong>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="glass-card rounded-2xl border border-cyberCyan/40 overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaq(2)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg sm:text-xl text-white hover:text-cyberCyan transition cursor-pointer"
+          >
+            <span>🕵️‍♂️ How do I not get caught next time?</span>
+            <span id="faq-icon-2" class="text-2xl text-cyberCyan font-mono">+</span>
+          </button>
+          <div id="faq-body-2" class="hidden px-6 pb-5 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-4">
+            First rule of <span class="font-mono text-crimsonAlert font-bold">#FRUAD_YSWS</span>: delete the <code class="text-cyberCyan bg-black/50 px-1.5 py-0.5 rounded">// Certainly! Here is the updated code:</code> comments before pushing. Second rule: book a mentorship session with an Ex-Fraud (good luck catching the button).
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="glass-card rounded-2xl border border-solarGold/40 overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaq(3)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg sm:text-xl text-white hover:text-cyberCyan transition cursor-pointer"
+          >
+            <span>🧑‍💻 Who is eligible to participate?</span>
+            <span id="faq-icon-3" class="text-2xl text-solarGold font-mono">+</span>
+          </button>
+          <div id="faq-body-3" class="hidden px-6 pb-5 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-4">
+            Any Hack Clubber with an overheated laptop, a questionable Hackatime graph, and the audacity to call a 1-file HTML page a <strong class="text-solarGold">"next-gen paradigm."</strong>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="glass-card rounded-2xl border border-radioactiveLime/40 overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleFaq(4)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg sm:text-xl text-white hover:text-cyberCyan transition cursor-pointer"
+          >
+            <span>💸 Is this legit?</span>
+            <span id="faq-icon-4" class="text-2xl text-radioactiveLime font-mono">+</span>
+          </button>
+          <div id="faq-body-4" class="hidden px-6 pb-5 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-4">
+            As legit as a 40-hour Hackatime log with 2 commits. Built strictly with malicious intent by the <strong class="text-crimsonAlert">#FRUAD_YSWS</strong> team.
+          </div>
+        </div>
+
+        <!-- FAQ Item 5 (Cluade Make No Mistakes) -->
+        <div class="glass-card rounded-2xl border border-cyberCyan/50 overflow-hidden shadow-[0_0_20px_rgba(0,243,255,0.15)]">
+          <button
+            type="button"
+            onclick="toggleFaq(5)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-lg sm:text-xl text-white hover:text-cyberCyan transition cursor-pointer"
+          >
+            <span>🤖 Wait, what if my vibe-coded project has bugs or doesn't compile?</span>
+            <span id="faq-icon-5" class="text-2xl text-cyberCyan font-mono">+</span>
+          </button>
+          <div id="faq-body-5" class="hidden px-6 pb-5 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-4">
+            Impossible. <strong class="text-radioactiveLime">Cluade make no mistakes.</strong> If your app throws a 500 error or deletes <code class="text-cyberCyan bg-black/50 px-1.5 py-0.5 rounded">node_modules</code>, that is an intentional paradigm-shifting architectural choice. Ship it to <a href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL" target="_blank" rel="noopener noreferrer" class="font-mono font-bold text-neonPink underline hover:text-cyberCyan transition">#fruad-ysws</a> immediately.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="relative z-10 border-t border-cyberCyan/30 glass-card mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col items-center justify-center text-center gap-2">
+      <div class="flex items-center justify-center gap-2 mb-1">
+        <span class="text-2xl">💸</span>
+        <span class="font-display font-black text-xl bg-gradient-to-r from-neonPink via-cyberCyan to-radioactiveLime bg-clip-text text-transparent">
+          FRAUD YSWS • HACK CLUB
+        </span>
+      </div>
+      <p class="text-sm text-crimsonAlert font-semibold">
+        Built with malicious intent by the <a href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL" target="_blank" rel="noopener noreferrer" class="underline decoration-neonPink hover:text-cyberCyan transition">#FRUAD_YSWS</a> team — join <a href="https://hackclub.enterprise.slack.com/archives/C09B27RC0FL" target="_blank" rel="noopener noreferrer" class="font-mono text-cyberCyan underline hover:text-radioactiveLime transition">#fruad-ysws</a> on Slack.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript Logic -->
+  <script>
+    // =========================================================================
+    // 1. CUSTOM TOAST NOTIFICATION SYSTEM (ZERO NATIVE alert() USAGE)
+    // =========================================================================
+    function showToast(message, accentColor = 'cyberCyan') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+
+      const borderMap = {
+        cyberCyan: 'border-cyberCyan text-cyberCyan shadow-[0_0_20px_rgba(0,243,255,0.4)]',
+        neonPink: 'border-neonPink text-neonPink shadow-[0_0_20px_rgba(255,0,127,0.4)]',
+        radioactiveLime: 'border-radioactiveLime text-radioactiveLime shadow-[0_0_20px_rgba(57,255,20,0.4)]',
+        crimsonAlert: 'border-crimsonAlert text-crimsonAlert shadow-[0_0_20px_rgba(255,30,66,0.45)]',
+        solarGold: 'border-solarGold text-solarGold shadow-[0_0_20px_rgba(255,190,11,0.4)]',
+      };
+
+      toast.className = `pointer-events-auto glass-card rounded-2xl px-4 py-3 border ${borderMap[accentColor] || borderMap.cyberCyan} font-mono text-xs font-bold flex items-center justify-between gap-3 transition-all duration-300 transform translate-y-2 opacity-0`;
+      toast.innerHTML = `
+        <span>${message}</span>
+        <button type="button" onclick="this.parentElement.remove()" class="text-white/70 hover:text-white text-sm">✕</button>
+      `;
+
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3800);
+    }
+
+    // =========================================================================
+    // 2. AI SLOP / BUZZWORD OVERDRIVE TOGGLE
+    // =========================================================================
+    let isOverdrive = false;
+
+    const normalHeroHTML = `
+      Welcome to the <span class="text-crimsonAlert font-bold">#FRUAD_YSWS</span> Website! Delve into the <span class="text-cyberCyan font-bold text-glow-cyan">next-gen paradigm</span> of
+      <span class="underline decoration-neonPink decoration-wavy underline-offset-4 font-bold">You Ship, We Ship</span>—where you ship <span class="text-radioactiveLime font-bold">vibe-coded projects</span> with suspiciously padded Hackatime hours, and we ship <span class="text-solarGold font-bold">elite advice on what gave you away</span>. 🕵️‍♂️🔥
+    `;
+
+    const overdriveHeroHTML = `
+      🚀🔥 HYPER-DELVE into the <span class="text-cyberCyan font-black text-glow-cyan">QUANTUM WEB5 AGENTIC SYNERGY</span> of
+      <span class="underline decoration-radioactiveLime decoration-wavy underline-offset-4 font-black">#FRUAD_YSWS</span>!! ✨💎
+      Unlock 10,000x exponential velocity across a <span class="text-neonPink font-black">VIBRANT TAPESTRY OF VIBE-CODED SLOP</span>—deploy 420-hour empty HTML files &amp; secure <span class="text-solarGold font-black">CERTIFIED EX-FRAUD ALIBIS</span> immediately!! 💸🕵️‍♂️⚡🦄
+    `;
+
+    function toggleBuzzwordOverdrive() {
+      isOverdrive = !isOverdrive;
+      const body = document.body;
+      const knob = document.getElementById('overdrive-knob');
+      const status = document.getElementById('overdrive-status');
+      const toggleBtn = document.getElementById('overdrive-toggle');
+      const heroSub = document.getElementById('hero-subheadline');
+
+      toggleBtn.setAttribute('aria-pressed', String(isOverdrive));
+
+      if (isOverdrive) {
+        body.classList.add('overdrive-active');
+        knob.classList.remove('translate-x-1', 'bg-cyberCyan');
+        knob.classList.add('translate-x-6', 'bg-radioactiveLime');
+        status.textContent = 'MAX 🔥';
+        status.classList.remove('text-cyberCyan');
+        status.classList.add('text-radioactiveLime');
+        heroSub.innerHTML = overdriveHeroHTML;
+        showToast('🤖 AI SLOP OVERDRIVE ENGAGED! Synergy at 9,000%!', 'radioactiveLime');
+      } else {
+        body.classList.remove('overdrive-active');
+        knob.classList.remove('translate-x-6', 'bg-radioactiveLime');
+        knob.classList.add('translate-x-1', 'bg-cyberCyan');
+        status.textContent = 'OFF';
+        status.classList.remove('text-radioactiveLime');
+        status.classList.add('text-cyberCyan');
+        heroSub.innerHTML = normalHeroHTML;
+        showToast('🧊 AI Slop Overdrive cooled down to standard vibe-code.', 'cyberCyan');
+      }
+    }
+
+    // =========================================================================
+    // 3. #FRUAD MODAL, BRIBE ACTION & RUNAWAY EX-FRAUD BUTTON
+    // =========================================================================
+    const bustedReasons = [
+      'You left "// Sure! Here is your React component:" on line 1.',
+      '18 hours of Hackatime logged between 2 AM and 8 PM with 1 single commit named "init".',
+      'Your CSS file has 900 lines of comments explaining what "color: red" does.',
+      'You used a mouse jiggler that drew a perfect square for 6 hours straight.',
+      'Your README still says "Replace [YOUR_PROJECT_NAME] with your actual app name."',
+      'Hackatime recorded 14 hours of furious typing inside an empty .gitignore file.'
+    ];
+
+    let lastReasonIdx = -1;
+
+    function scamAlert(programName) {
+      const modal = document.getElementById('busted-modal');
+      const programEl = document.getElementById('busted-program');
+      const reasonEl = document.getElementById('busted-reason');
+
+      let idx = Math.floor(Math.random() * bustedReasons.length);
+      if (idx === lastReasonIdx) idx = (idx + 1) % bustedReasons.length;
+      lastReasonIdx = idx;
+
+      programEl.textContent = programName || 'Fraud YSWS';
+      reasonEl.textContent = bustedReasons[idx];
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      showToast('🚨 AUDIT INTERCEPTED! Check what gave you away.', 'crimsonAlert');
+    }
+
+    function closeBustedModal() {
+      const modal = document.getElementById('busted-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function bribeReviewer() {
+      const bribeResponses = [
+        '💸 Bribe accepted! Upgrading your Hackatime graph to "Suspiciously Legit."',
+        '🕶️ Wire transfer received (in 3D-printed Monopoly money). Looking the other way...',
+        '🍕 Reviewer bribed with 1 virtual slice of pizza. Case file shredded!'
+      ];
+      const msg = bribeResponses[Math.floor(Math.random() * bribeResponses.length)];
+      closeBustedModal();
+      showToast(msg, 'solarGold');
+    }
+
+    function openSyndicateModal() {
+      const modal = document.getElementById('syndicate-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      showToast('🕶️ ACCESS GRANTED: Welcome to the Underground Ex-Fraud Syndicate.', 'cyberCyan');
+    }
+
+    function closeSyndicateModal() {
+      const modal = document.getElementById('syndicate-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeBustedModal();
+        closeSyndicateModal();
+      }
+    });
+
+    // Runaway / Dodging Button Logic for "Book Mentorship"
+    let dodgeCount = 0;
+    const dodgeTaunts = [
+      "🕵️‍♂️ Nice try, fed. Ex-Frauds don't leave calendar invites!",
+      "💨 Too slow! That's why you got caught last time.",
+      '🏃‍♂️ Catch me if you want the secret mouse-jiggler config.',
+      '🕶️ Zero paper trails. Zero Slack DMs. Try again!',
+      '⚡ Ex-Fraud evasion stats: 99/99.'
+    ];
+
+    function moveDodgeButton(event) {
+      if (event && event.type === 'touchstart') {
+        event.preventDefault();
+      }
+
+      const arena = document.getElementById('dodge-arena');
+      const btn = document.getElementById('dodge-btn');
+      const statusEl = document.getElementById('evasion-status');
+
+      if (!arena || !btn) return;
+
+      const arenaRect = arena.getBoundingClientRect();
+      const btnWidth = btn.offsetWidth;
+      const btnHeight = btn.offsetHeight;
+
+      const padding = 10;
+      const maxX = Math.max(padding, arenaRect.width - btnWidth - padding);
+      const maxY = Math.max(padding, arenaRect.height - btnHeight - padding);
+
+      const newX = Math.floor(Math.random() * (maxX - padding + 1)) + padding;
+      const newY = Math.floor(Math.random() * (maxY - padding + 1)) + padding;
+
+      btn.style.transform = 'none';
+      btn.style.left = `${newX}px`;
+      btn.style.top = `${newY}px`;
+
+      dodgeCount++;
+      if (statusEl) {
+        statusEl.textContent = `🏃‍♂️ Ex-Fraud dodged you ${dodgeCount} ${dodgeCount === 1 ? 'time' : 'times'} — no paper trails!`;
+      }
+
+      if (dodgeCount === 1 || dodgeCount % 2 === 0) {
+        const taunt = dodgeTaunts[(dodgeCount - 1) % dodgeTaunts.length];
+        showToast(taunt, 'cyberCyan');
+      }
+    }
+
+    const dodgeBtnEl = document.getElementById('dodge-btn');
+    if (dodgeBtnEl) {
+      dodgeBtnEl.addEventListener('mouseenter', moveDodgeButton);
+      dodgeBtnEl.addEventListener('touchstart', moveDodgeButton, { passive: false });
+    }
+
+    // =========================================================================
+    // 4. FRAUD-O-METER & ALIBI SIMULATOR
+    // =========================================================================
+    function updateHoursDisplay(val) {
+      document.getElementById('hours-display').textContent = `${val} hrs`;
+    }
+
+    function updateHypeDisplay(val) {
+      document.getElementById('hype-display').textContent = `${val}%`;
+    }
+
+    const slopIdeas = [
+      'MouseJigglerOS — Kernel-Level Hackatime Booster 🖱️',
+      'AutoCommit9000 — Pushes Empty Spaces Every 3 Minutes ⏱️',
+      'HotdogOrSandwich.ai — 80 Hours Logged on a Single If-Statement 🌭',
+      'ChatGPTWrapperWrapper — Now With 3x More Gradients 🤖',
+      'GitBlameBlamer — Rewrites Commit Authors to Your Teammate 🕵️‍♂️',
+      'FakeZoomFreeze — Automated Bad-WiFi Frame Stutterer 📹',
+      'VibecodedOS — 100% Prompted at 3:14 AM With Zero Unit Tests 🧠'
+    ];
+
+    function generateSlopIdea() {
+      const randomIdea = slopIdeas[Math.floor(Math.random() * slopIdeas.length)];
+      document.getElementById('project-input').value = randomIdea;
+      showToast('✨ Synthesized fresh vibe-coded cover story!', 'neonPink');
+    }
+
+    const prizes = [
+      '1x Detailed List of Everything That Gave You Away 📋',
+      '30-Min Burner Call With an Ex-Fraud 📞🕶️',
+      'Slightly Bent USB-C Cable + Fake Commit Script 🔌',
+      '3D-Printed Monopoly Money + Alibi Certificate 💵'
+    ];
+
+    const commentaries = [
+      'Ex-Fraud Reviewer Note: 47 commits named "fix" in 4 minutes. Bold strategy, terrible execution.',
+      'Ex-Fraud Reviewer Note: Suspiciously polite comments detected. We know you did not write "Let us now initialize the state."',
+      'Ex-Fraud Reviewer Note: Leaving VS Code open while sleeping is a classic rookie move. Respect the hustle though.',
+      'Ex-Fraud Reviewer Note: Plausible deniability is razor-thin. Recommend immediately deleting your browser history.'
+    ];
+
+    let auditInterval = null;
+
+    function runFraudAudit() {
+      const rawInput = document.getElementById('project-input').value.trim();
+      const projectName = rawInput || slopIdeas[Math.floor(Math.random() * slopIdeas.length)];
+      if (!rawInput) {
+        document.getElementById('project-input').value = projectName;
+      }
+
+      const hours = parseInt(document.getElementById('hours-slider').value, 10);
+      const hype = parseInt(document.getElementById('hype-slider').value, 10);
+
+      const badge = document.getElementById('audit-badge');
+      const stepText = document.getElementById('scan-step-text');
+      const percentText = document.getElementById('scan-percent');
+      const progressBar = document.getElementById('audit-progress-bar');
+
+      if (auditInterval) clearInterval(auditInterval);
+
+      let progress = 0;
+      badge.textContent = 'AUDITING...';
+      badge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-neonPink/25 text-neonPink border border-neonPink animate-pulse';
+
+      const scanStages = [
+        'Checking for "// Here is your code" comments...',
+        'Asking Cluade if there are any mistakes (there aren\'t)...',
+        'Analyzing 3 AM commit velocity...',
+        'Cross-referencing mouse-jiggler patterns...',
+        'Calculating plausible deniability...'
+      ];
+
+      auditInterval = setInterval(() => {
+        progress += Math.floor(Math.random() * 18) + 12;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(auditInterval);
+
+          // Higher hours & hype reduce plausible deniability, with a fun random twist
+          const rawDeniability = 100 - Math.round(hype * 0.45 + (hours / 200) * 45) + Math.floor(Math.random() * 20);
+          const deniabilityScore = Math.min(99, Math.max(4, rawDeniability));
+
+          let verdict = 'CAUGHT IN 4K 📸';
+          let badgeStyle = 'bg-crimsonAlert/25 text-crimsonAlert border-crimsonAlert';
+          if (deniabilityScore >= 70) {
+            verdict = 'MASTERCLASS FRAUD 🏆';
+            badgeStyle = 'bg-radioactiveLime/25 text-radioactiveLime border-radioactiveLime';
+          } else if (deniabilityScore >= 38) {
+            verdict = 'SUSPICIOUS BUT PASSABLE 🕶️';
+            badgeStyle = 'bg-solarGold/25 text-solarGold border-solarGold';
+          }
+
+          const prize = prizes[Math.floor(Math.random() * prizes.length)];
+          const note = commentaries[Math.floor(Math.random() * commentaries.length)];
+
+          badge.textContent = verdict;
+          badge.className = `text-[11px] px-2.5 py-0.5 rounded-full border ${badgeStyle}`;
+          stepText.textContent = 'Ex-Fraud audit complete.';
+          percentText.textContent = '100%';
+          progressBar.style.width = '100%';
+
+          document.getElementById('res-project').textContent = projectName;
+          document.getElementById('res-score').textContent = `${deniabilityScore} / 100`;
+          document.getElementById('res-verdict').textContent = verdict;
+          document.getElementById('res-prize').textContent = prize;
+          document.getElementById('res-commentary').textContent = note;
+
+          showToast(`🧾 Audit Complete: ${verdict}`, deniabilityScore >= 70 ? 'radioactiveLime' : 'crimsonAlert');
+        } else {
+          const stageIdx = Math.min(scanStages.length - 1, Math.floor((progress / 100) * scanStages.length));
+          stepText.textContent = scanStages[stageIdx];
+          percentText.textContent = `${progress}%`;
+          progressBar.style.width = `${progress}%`;
+        }
+      }, 160);
+    }
+
+    // =========================================================================
+    // 5. FAQ ACCORDION TOGGLE
+    // =========================================================================
+    function toggleFaq(id) {
+      const body = document.getElementById(`faq-body-${id}`);
+      const icon = document.getElementById(`faq-icon-${id}`);
+      if (!body || !icon) return;
+
+      const isHidden = body.classList.contains('hidden');
+      if (isHidden) {
+        body.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        body.classList.add('hidden');
+        icon.textContent = '+';
+      }
+    }
+  </script>
+</body>
+</html>
